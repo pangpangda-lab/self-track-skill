@@ -1,0 +1,29 @@
+{
+  "_comment": "合成样例，仅用于演示数据结构，与任何真实记录无关。",
+  "date": "2026-01-01",
+  "raw": "今天还行，上午看了两章药理，下午有点困，晚上早点睡",
+  "sleep": {
+    "bed_time": "23:30",
+    "wake_time": "07:00",
+    "hours": 7.5,
+    "quality": 3
+  },
+  "body": {
+    "fatigue": 2,
+    "symptoms": [],
+    "energy": 3
+  },
+  "study": {
+    "subjects": ["药理学"],
+    "hours": 2,
+    "completion": 50,
+    "efficiency": 3
+  },
+  "mood": {
+    "level": 3,
+    "events": []
+  },
+  "missing": ["sleep.quality 为推定值", "study.completion 为推定值"],
+  "diary": "今天上午看了两章药理，下午状态一般，略有困意，晚上提前休息。",
+  "score": null
+}
